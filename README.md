@@ -1,8 +1,7 @@
 # PR Beginner Practice
 
 ## About
-This repository is created to learn
-Git and GitHub from scratch.
+This repository is created to learn Git and GitHub from scratch.
 
 ## Topics Covered
 - Git basics
@@ -14,8 +13,4 @@ Git and GitHub from scratch.
 - Gitignore files
 
 ## Purpose
-To practise version control and
-collaboration using GitHub.
-
-## Author
-Kishore
+To practise version control and collaboration using GitHub.
